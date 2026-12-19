@@ -1,6 +1,6 @@
 - 👋 Hi, I’m Tommy
 - 👀 I’m interested in coding, riding and fishing
-- 🌱 I’m currently learning react native, rust and webrtc
+- 🌱 I’m currently learning rust and webrtc
 - 📫 How to reach me mulberry10th@gmail.com
 
 <!---
